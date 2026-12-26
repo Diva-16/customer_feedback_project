@@ -1,0 +1,19 @@
+Customer Feedback System/
+├── app.py
+├── db.py
+├── test_db.py
+├── requirements.txt
+├── .env
+├── .env.example
+├── .gitignore
+├── README.md
+├── setup.bat
+├── run.bat
+├── PROJECT_STRUCTURE.txt
+├── sql/
+│   └── customer_feedback_schema.sql
+├── templates/
+│   └── index.html
+└── static/
+    ├── style.css
+    └── script.js
